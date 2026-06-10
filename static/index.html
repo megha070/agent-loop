@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Loop</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Agent Loop</h1>
+    <label>Provider
+      <select id="provider-select">
+        <option value="anthropic">Anthropic (Claude)</option>
+        <option value="openai">OpenAI</option>
+      </select>
+    </label>
+    <label>Model
+      <select id="model-select"></select>
+    </label>
+    <span id="status" class="system-note"></span>
+  </header>
+
+  <div id="messages"></div>
+
+  <footer>
+    <input type="text" id="message-input" placeholder="Ask the agent to do something with the workspace..." />
+    <button id="send-btn">Send</button>
+    <button id="interrupt-btn" disabled>Interrupt</button>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

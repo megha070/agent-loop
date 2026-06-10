@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+workspace/*
+!workspace/.gitkeep
+.DS_Store

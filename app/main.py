@@ -33,6 +33,7 @@ from fastapi.staticfiles import StaticFiles
 from .agent_loop import AgentSession, run_agent_loop
 from .conversation import Message, TextBlock
 from .providers.anthropic_provider import AnthropicProvider
+from .providers.mock_provider import MockProvider
 from .providers.openai_provider import OpenAIProvider
 
 load_dotenv()
@@ -46,6 +47,7 @@ SYSTEM_PROMPT = (
 PROVIDERS = {
     "openai": OpenAIProvider(),
     "anthropic": AnthropicProvider(),
+    "mock": MockProvider(),
 }
 
 SESSIONS: dict[str, AgentSession] = {}

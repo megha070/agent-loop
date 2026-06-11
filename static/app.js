@@ -1,4 +1,5 @@
 const MODELS = {
+  mock: ["mock-model (no API key needed)"],
   anthropic: [
     "claude-opus-4-1-20250805",
     "claude-sonnet-4-20250514",
